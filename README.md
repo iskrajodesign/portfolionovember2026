@@ -7,7 +7,7 @@
     index.html          почетна (македонски): HTML, CSS и JavaScript
     proekti/ za-mene/ prasanja/ kontakt/ privatnost/ uslovi/    останатите страници (македонски), секоја со свој index.html
     en/  sr/            истите седум страници на англиски и српски
-    404.html            страница за грешка 404 (GitHub Pages ја прикажува сама; користи патека /portfolio/, па ако сајтот се префрли на свој домен, смени ја)
+    404.html            страница за грешка 404 (GitHub Pages ја прикажува сама; користи патека /portfolionovember2026/, па ако сајтот се префрли на свој домен, смени ја)
     img/                148 датотеки, сите се користат на страницата (.webp, плус og.jpg и apple-touch-icon.png)
     fonts/              8 фонтови (woff2): Old Standard TT, Spectral и Unbounded, кирилица и латиница
     robots.txt          правила за пребарувачи
@@ -22,8 +22,8 @@
 
 ## Објавување на GitHub Pages
 
-Репозиториум: `iskrajodesign/portfolio`, гранка `main`, папка `/ (root)`.
-Адреса: https://iskrajodesign.github.io/portfolio/
+Репозиториум: `iskrajodesign/portfolionovember2026`, гранка `main`, папка `/ (root)`.
+Адреса: https://iskrajodesign.github.io/portfolionovember2026/
 
 Објавувањето е преку Git push во гранката `main`. Нема build и нема дополнителни чекори.
 
@@ -32,7 +32,7 @@
 
 ## Адреса во `<head>`, sitemap и robots
 
-`canonical`, `og:url`, `og:image`, JSON-LD и `sitemap.xml` моментално се поврзани со https://iskrajodesign.github.io/portfolio/. Ако адресата на сајтот се смени (на пример свој домен), таа се менува на сите тие места.
+`canonical`, `og:url`, `og:image`, JSON-LD и `sitemap.xml` моментално се поврзани со https://iskrajodesign.github.io/portfolionovember2026/. Ако адресата на сајтот се смени (на пример свој домен), таа се менува на сите тие места.
 
 ## Формулар
 
